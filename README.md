@@ -32,37 +32,6 @@ These implementations demonstrate the core concepts of:
 - **External Symbol Resolution**
 - **Relocation and Linking**
 
-## 📁 Project Structure
-
-```
-System-Software/
-├── README.md
-├── Assembler/
-│   ├── pass1.c                 # Pass 1 of Two-Pass Assembler
-│   ├── pass1.exe               # Compiled Pass 1 executable
-│   ├── pass2.c                 # Pass 2 of Two-Pass Assembler
-│   ├── pass2.exe               # Compiled Pass 2 executable
-│   ├── input.txt               # Assembly source code input
-│   ├── optab.txt               # Operation Code Table
-│   ├── intermediate.txt        # Intermediate file (Pass 1 output)
-│   ├── symtab.txt             # Symbol Table
-│   ├── objcode.txt            # Object code output
-│   ├── output.txt             # Final assembly listing
-│   └── length.txt             # Program length information
-└── Linking-Loader/
-    ├── pass1.c                # Pass 1 of Linking Loader
-    ├── pass1.exe              # Compiled Pass 1 executable
-    ├── pass2.c                # Pass 2 of Linking Loader
-    ├── pass2.exe              # Compiled Pass 2 executable
-    ├── algorithm.txt          # Algorithm documentation
-    ├── INPUT.DAT              # Object code input (main program)
-    ├── INPUT1.DAT             # Object code input (module 1)
-    ├── INPUT2.DAT             # Object code input (module 2)
-    ├── LINK1IN.DAT           # Additional linking input
-    ├── ESTAB.DAT             # External Symbol Table
-    ├── OUTPUT.DAT            # Final loaded program
-    └── inp.DAT               # Additional input data
-```
 
 ## ✨ Features
 
