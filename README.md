@@ -105,7 +105,7 @@ System-Software/
 
 1. **Clone or Download the repository**:
    ```powershell
-   git clone <repository-url>
+   git clone https://github.com/yuvarajpanditrathod/Assembler-Linking-Loader.git
    cd System-Software
    ```
 
