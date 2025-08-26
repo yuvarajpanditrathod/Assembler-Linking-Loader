@@ -3,6 +3,12 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Language: C](https://img.shields.io/badge/Language-C-blue.svg)](https://en.wikipedia.org/wiki/C_(programming_language))
 [![Platform: Windows](https://img.shields.io/badge/Platform-Windows-lightgrey.svg)](https://www.microsoft.com/windows)
+[![Assembler](https://img.shields.io/badge/Assembler-Implemented-brightgreen.svg)](https://en.wikipedia.org/wiki/Assembly_language)
+[![Linker](https://img.shields.io/badge/Linker-Simulation-orange.svg)](https://en.wikipedia.org/wiki/Linker_(computing))
+[![Loader](https://img.shields.io/badge/Loader-Program-red.svg)](https://en.wikipedia.org/wiki/Loader_(computing))
+[![Compilation](https://img.shields.io/badge/Concept-Compilation-blueviolet.svg)](https://en.wikipedia.org/wiki/Compiler)
+[![Operating Systems](https://img.shields.io/badge/Subject-Operating%20Systems-critical.svg)](https://en.wikipedia.org/wiki/Operating_system)
+
 
 ## 📋 Table of Contents
 - [Overview](#overview)
